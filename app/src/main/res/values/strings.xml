@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Biodata-ku</string>
+    <string name="foto_saya">Foto Profil</string>
+    <string name="nama">AGUS PURNAWA</string>
+    <string name="nim">NIM: 31123023</string>
+    <string name="jurusan">Jurusan: Teknik Informatika</string>
+    <string name="hobi">Hobi: Berenang &amp; Jogging</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#FFFFFF"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="289dp"
+        app:srcCompat="@drawable/bg1"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/txtJudul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kategori"
+        android:textColor="#000000"
+        android:textSize="22sp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/txtAfirmasi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Afirmasi positif akan muncul di sini."
+        android:textColor="#333333"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnPlay"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:text="Play Audio"
+        android:layout_margin="6dp" />
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:text="Stop Audio"
+        android:layout_margin="6dp" />
+
+    <Button
+        android:id="@+id/btnAfirmasi"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:text="Putar Afirmasi (TTS)"
+        android:layout_margin="6dp" />
+
+    <Button
+        android:id="@+id/btnSimpan"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:text="Simpan Favorit"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>
